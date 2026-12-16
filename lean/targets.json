@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-230252-EB59-PlanarIsoscelesFreeSetsDetermineSuperlinearDistances",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "6eb47e748a8ee7e572292159ea3a8f18bea3721615d587eab58dccb24d5c8661",
+      "source": {
+        "revision": "ae6cf376af4fd64336466ac3540ce5e3374c1696",
+        "path": "README.md",
+        "sha256": "580cfb55285fdcb3b6a5577c6e4a4afc4285298bf9e0729236379231a25914fe",
+        "authors": [
+          "Paul Erdős",
+          "R. O. Davies"
+        ],
+        "locator": "Erdős Problem 657, main planar statement. Erdős’s 1975 paper, printed page 101, Section 1, paragraph immediately after equation (9). For the growth question and original attribution, see Erdős’s 1973 survey, printed page 136, Section 14, item 5, equation (14.8).",
+        "prior_credit": "Paul Erdős and R. O. Davies posed the fixed-dimensional growth question. Erdős later explicitly asked for the planar minimum under the three-distinct-distances condition. The index’s notes report that Erdős later named Füredi, Ruzsa and Pach among those who investigated the planar problem."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $D(A)$ be the number of distinct distances determined by the whole set.\n$$D(A)=\\bigl|\\{\\lVert x-y\\rVert_2:x,y\\in A,\\ x\\ne y\\}\\bigr|.$$\nEach distance value is counted once, and both endpoints range over the whole set.\n\nIs there a function $f:\\mathbb{N}\\to\\mathbb{R}$ with $f(n)\\to+\\infty$ as $n\\to\\infty$ such that every point set satisfying the assumptions has $D(A)\\ge n f(n)$?",
+          "title": "Erdős Problem 657 on superlinear distinct distances in planar sets without isosceles triangles",
+          "value": "The target fixes which triples are allowed and counts distances realized anywhere in the plane point set. It specifies a lower bound whose ratio to the number of points tends to infinity."
+        },
+        "zh": {
+          "statement": "记 $D(A)$ 为整个点集确定的不同距离数。\n$$D(A)=\\bigl|\\{\\lVert x-y\\rVert_2:x,y\\in A,\\ x\\ne y\\}\\bigr|.$$\n两个端点都遍历整个点集，每种距离值只计一次。\n\n是否存在函数 $f:\\mathbb{N}\\to\\mathbb{R}$，使得 $n\\to\\infty$ 时 $f(n)\\to+\\infty$，且每个满足假设的点集都满足 $D(A)\\ge n f(n)$？",
+          "title": "Erdős 第 657 题中无等腰三角形的平面点集是否确定超线性多种距离？",
+          "value": "命题明确了三点组须满足的条件，并统计整个平面点集实现的不同距离值。它要求下界与点数之比趋于无穷。"
+        }
+      }
+    }
+  }
 }
